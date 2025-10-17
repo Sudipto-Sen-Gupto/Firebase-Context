@@ -1,0 +1,7 @@
+nav a{
+    margin-left:20px;
+}
+nav .active{
+    color: blue;
+    text-decoration:overline;
+}
